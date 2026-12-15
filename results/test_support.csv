@@ -1,0 +1,5 @@
+panel,rows,rank_evaluable_rows,targets,rank_evaluable_targets,series,rank_evaluable_series,unique_endpoints
+pointwise,119270,,2591,,,,119270
+general,37885,35180.0,1402,1365.0,11146.0,10652.0,51186
+cliff_panel,2947,1941.0,227,195.0,787.0,611.0,4343
+strong_cliff,437,437.0,94,94.0,173.0,173.0,738

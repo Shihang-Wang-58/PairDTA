@@ -1,0 +1,24 @@
+seed: 42
+training:
+  max_epochs: 180
+  patience: 25
+  batch_size: 256
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  gradient_clip_norm: 5.0
+  checkpoint_every_epochs: 5
+  pointwise_loss: mse
+  label_transform: subtract_fit_train_mean
+  selection: minimum_official_train_fold0_mse_then_fresh_full_train_refit
+  pair_weights:
+    rank: 1.0
+    delta: 0.5
+    consistency: 0.25
+queue:
+  capacity: 8192
+  top_k: 8
+  tie_threshold: 0.1
+  rank_margin: 0.2
+  weight: 0.1
+  warmup_epochs: 2
+  ramp_end_epoch: 10

@@ -1,0 +1,13 @@
+seeds: [1, 42, 2026]
+max_updates: 20000
+validate_every: 1000
+point_batch: 256
+pair_batch: 128
+learning_rate: 0.0001
+weight_decay: 0.0001
+gradient_clip_norm: 1.0
+pair_weights: {rank: 1.0, delta: 0.5, consistency: 0.25}
+objectives:
+  pairdta_p: {}
+  pairdta_r: {general: 1.0}
+  pairdta_r_cliff: {general: 1.0, cliff: 0.25}

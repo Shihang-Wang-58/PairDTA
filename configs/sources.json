@@ -1,0 +1,146 @@
+{
+  "davis/Y": {
+    "url": "https://raw.githubusercontent.com/hkmztrk/DeepDTA/a546a8433a6822e958f36171c4356ad6f414d623/data/davis/Y",
+    "sha256": "9855c4f234ec6dd18295b0e0cd6ee54214cafa908c6eb1d447b47d454fc0294a"
+  },
+  "davis/folds/train_fold_setting1.txt": {
+    "url": "https://raw.githubusercontent.com/hkmztrk/DeepDTA/a546a8433a6822e958f36171c4356ad6f414d623/data/davis/folds/train_fold_setting1.txt",
+    "sha256": "bb7a63b2178c40a4e2417bc701b95511407787fa5eabb6a43a695fe6bd722f56"
+  },
+  "davis/folds/test_fold_setting1.txt": {
+    "url": "https://raw.githubusercontent.com/hkmztrk/DeepDTA/a546a8433a6822e958f36171c4356ad6f414d623/data/davis/folds/test_fold_setting1.txt",
+    "sha256": "c97589fa2fae318b01870854af0ab6fdd155dd38524cc6ac1d0319418ac6d568"
+  },
+  "kiba/Y": {
+    "url": "https://raw.githubusercontent.com/hkmztrk/DeepDTA/a546a8433a6822e958f36171c4356ad6f414d623/data/kiba/Y",
+    "sha256": "53857b84218ba3d60293c70ab79e2abd83d615d06218c73c150f6dfb4c7134a6"
+  },
+  "kiba/folds/train_fold_setting1.txt": {
+    "url": "https://raw.githubusercontent.com/hkmztrk/DeepDTA/a546a8433a6822e958f36171c4356ad6f414d623/data/kiba/folds/train_fold_setting1.txt",
+    "sha256": "da74eeeb2c3e7d52a2fd6daac0dc105bba097c222337230eec69d9fd7e1c301e"
+  },
+  "kiba/folds/test_fold_setting1.txt": {
+    "url": "https://raw.githubusercontent.com/hkmztrk/DeepDTA/a546a8433a6822e958f36171c4356ad6f414d623/data/kiba/folds/test_fold_setting1.txt",
+    "sha256": "92801eec2caddf950235c6c6a46d999d2eeeaa6d35cbeffd68c72a5cf54b208d"
+  },
+  "moleculeace/CHEMBL1862_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL1862_Ki.csv",
+    "sha256": "c69adcbb021591ba2c564df1e9eb55d465b3c51e78d0237ec0527942eb20cfdb"
+  },
+  "moleculeace/CHEMBL1871_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL1871_Ki.csv",
+    "sha256": "49d7f824fdbbc1c87fc69e239934558ac7e8612ca4c7e034314600b0b7c51821"
+  },
+  "moleculeace/CHEMBL2034_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL2034_Ki.csv",
+    "sha256": "9b9f4cca381cfd9e240603b0af24d9de742e421b984daf08c7c2458132eb3e4b"
+  },
+  "moleculeace/CHEMBL2047_EC50.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL2047_EC50.csv",
+    "sha256": "db8946f3daa245ad3e03576aca1e6ea44eda560abd9f730090762a6b68cc8c39"
+  },
+  "moleculeace/CHEMBL204_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL204_Ki.csv",
+    "sha256": "54da2410087fb6a7d39e327e06af9b63044121bffbae9e3a8b61589217544e05"
+  },
+  "moleculeace/CHEMBL2147_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL2147_Ki.csv",
+    "sha256": "33a1ff7d4b2a9ca684550b74148a2e0674e0810b48a7d8deacf44881b00d2b2a"
+  },
+  "moleculeace/CHEMBL214_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL214_Ki.csv",
+    "sha256": "6d412099986b7b9769d878a6fd9a6cf137f257455a87610a4f35b00daa86758f"
+  },
+  "moleculeace/CHEMBL218_EC50.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL218_EC50.csv",
+    "sha256": "2cad0b9bde956e6ce9b0cff150f674270bebf4c52afce7aaa74abdaaccc192c2"
+  },
+  "moleculeace/CHEMBL219_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL219_Ki.csv",
+    "sha256": "12bdaa25aff44ec4abef3b09199338405074ef39677843b7f46a006b8938f307"
+  },
+  "moleculeace/CHEMBL228_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL228_Ki.csv",
+    "sha256": "7251c50e7eb40080edb762b3ee5bd37e10046ea121a52ff8e0e9eb0a7a0b76c2"
+  },
+  "moleculeace/CHEMBL231_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL231_Ki.csv",
+    "sha256": "878adc58fce97794d5df1352c2f17631906007d8228c7f7f132360e49e811260"
+  },
+  "moleculeace/CHEMBL233_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL233_Ki.csv",
+    "sha256": "1bcbc97887a9dbffd51088fd3a77bd66b65ff9d050046a4dfc0003bae85b5670"
+  },
+  "moleculeace/CHEMBL234_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL234_Ki.csv",
+    "sha256": "447d38f659b86c7177f022b16f028db6828ab09c80051e74dad420168970f657"
+  },
+  "moleculeace/CHEMBL235_EC50.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL235_EC50.csv",
+    "sha256": "48f9eae7eea5e1241fbd2bb8d936a323a93562275c4d4de746d644d76dadb66e"
+  },
+  "moleculeace/CHEMBL236_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL236_Ki.csv",
+    "sha256": "c40c6e987e6caf5019faf7aa19eee82ec9b500d51650d031bab473c6425601ee"
+  },
+  "moleculeace/CHEMBL237_EC50.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL237_EC50.csv",
+    "sha256": "dd5ef9a0cf3157f337b520d271d18ffd58bd4df2436203e4ccb1b241cfa6c9e7"
+  },
+  "moleculeace/CHEMBL237_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL237_Ki.csv",
+    "sha256": "20474e12e78596d28cd238cfde693dd476d29797c54efcb60ff0276c345592f1"
+  },
+  "moleculeace/CHEMBL238_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL238_Ki.csv",
+    "sha256": "305d33df171e112c1cd75855c12377b0096e4e3726b910339169b1ab982a2c05"
+  },
+  "moleculeace/CHEMBL239_EC50.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL239_EC50.csv",
+    "sha256": "bbba9d4fdbd8cda84eb66a4fdc07af989454ff85a9f182a86d14fa94543cae41"
+  },
+  "moleculeace/CHEMBL244_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL244_Ki.csv",
+    "sha256": "b296c5956c9b3659fa039f057ebcb617919acd759c9255ed72bee917d99b4ef2"
+  },
+  "moleculeace/CHEMBL262_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL262_Ki.csv",
+    "sha256": "8b6df9f67a87855d4fda89d1bd977cf2f3b71327387d2e0ba6c8673640fb94dd"
+  },
+  "moleculeace/CHEMBL264_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL264_Ki.csv",
+    "sha256": "4c70fb8a6292a07ab4d65c805d967ac14a38b730bc9422ac0f133af33d899bcb"
+  },
+  "moleculeace/CHEMBL2835_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL2835_Ki.csv",
+    "sha256": "0c2226e533a9aad3ce59c48f90fca3b13910764dbc030ae4cdcb2f656cad5ec6"
+  },
+  "moleculeace/CHEMBL287_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL287_Ki.csv",
+    "sha256": "e857875848bb64dc6e327e6c42fe9fd36526bbee1b976de4521b55c4c6629894"
+  },
+  "moleculeace/CHEMBL2971_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL2971_Ki.csv",
+    "sha256": "4c83bb693523b6e4e1187482d603a4392c9299a2a21b031ddae85a9bb89d2e02"
+  },
+  "moleculeace/CHEMBL3979_EC50.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL3979_EC50.csv",
+    "sha256": "c351194eefbac48e0d4315cce44ff6731fc0b6a9a4d851e7b47cf9a81fd8cced"
+  },
+  "moleculeace/CHEMBL4005_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL4005_Ki.csv",
+    "sha256": "1483dad125d5d37719c5524d6b63bac93be6e7114f892a0d131ebc35f72632f7"
+  },
+  "moleculeace/CHEMBL4203_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL4203_Ki.csv",
+    "sha256": "f056efe7d24b98b789281ec07adb7a0118683ba5d8833c9fa296ddf8b438e3b2"
+  },
+  "moleculeace/CHEMBL4616_EC50.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL4616_EC50.csv",
+    "sha256": "d3690225e5a2000a4e34b5958be55674c892f0d7d8a6a3bc13a8ebb10c46b6a3"
+  },
+  "moleculeace/CHEMBL4792_Ki.csv": {
+    "url": "https://raw.githubusercontent.com/molML/MoleculeACE/main/MoleculeACE/Data/benchmark_data/CHEMBL4792_Ki.csv",
+    "sha256": "7fca442ad925803a72f9285b01d28a7b32372466a61183a0d5f2cdc4be90eb5e"
+  }
+}

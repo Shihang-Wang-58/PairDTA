@@ -1,0 +1,12 @@
+/data/
+/runs/
+/downloads/
+*.zip
+*.pt
+!examples/pairdta.pt
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store

@@ -1,0 +1,37 @@
+model_id,setting,metric,source_metric,seed_count,mean_value,sample_std
+pairdta_p,Internal locked test,Macro Spearman,fixed_macro_target_spearman,3,0.32717707346860686,0.005587924012030875
+pairdta_p,Internal locked test,RMSE,rmse,3,1.05217589069814,0.00631582526965639
+pairdta_p,Internal locked test,General macro rank,general_macro_per_target_accuracy,3,0.607501779272129,0.006137900496669544
+pairdta_p,Internal locked test,Cliff-panel macro target,cliff_macro_per_target_accuracy,3,0.527705284947294,0.026975393730377568
+pairdta_p,Internal locked test,Cliff-panel macro series,cliff_macro_per_series_accuracy,3,0.5455634994721048,0.010948946379499808
+pairdta_p,Internal locked test,Strong-cliff rank,cliff_primary_strong_rank_accuracy,3,0.574370709382151,0.01601830663615562
+pairdta_r,Internal locked test,Macro Spearman,fixed_macro_target_spearman,3,0.32207720347280794,0.014594939277310492
+pairdta_r,Internal locked test,RMSE,rmse,3,1.1075306680181116,0.0066977495763375534
+pairdta_r,Internal locked test,General macro rank,general_macro_per_target_accuracy,3,0.6312420557591808,0.009714118579019044
+pairdta_r,Internal locked test,Cliff-panel macro target,cliff_macro_per_target_accuracy,3,0.5890702743631958,0.02074799585947879
+pairdta_r,Internal locked test,Cliff-panel macro series,cliff_macro_per_series_accuracy,3,0.5634695889735083,0.01211742548903716
+pairdta_r,Internal locked test,Strong-cliff rank,cliff_primary_strong_rank_accuracy,3,0.5957284515636919,0.03115267407576225
+pairdta_r_cliff,Internal locked test,Macro Spearman,fixed_macro_target_spearman,3,0.31725674220599287,0.005348930810252942
+pairdta_r_cliff,Internal locked test,RMSE,rmse,3,1.1180963982194594,0.01063497687343072
+pairdta_r_cliff,Internal locked test,General macro rank,general_macro_per_target_accuracy,3,0.6232827622153737,0.005852586968750066
+pairdta_r_cliff,Internal locked test,Cliff-panel macro target,cliff_macro_per_target_accuracy,3,0.5512788987930275,0.011421635747741994
+pairdta_r_cliff,Internal locked test,Cliff-panel macro series,cliff_macro_per_series_accuracy,3,0.5549205317833107,0.008536147231501777
+pairdta_r_cliff,Internal locked test,Strong-cliff rank,cliff_primary_strong_rank_accuracy,3,0.6384439359267735,0.015854011968593856
+mlp_concat,Internal locked test,Macro Spearman,fixed_macro_target_spearman,3,0.29395725093358066,0.0108975379171485
+mlp_concat,Internal locked test,RMSE,rmse,3,1.1405393964412511,0.008198566093590681
+mlp_concat,Internal locked test,General macro rank,general_macro_per_target_accuracy,3,0.6053090983946132,0.007910042424198854
+mlp_concat,Internal locked test,Cliff-panel macro target,cliff_macro_per_target_accuracy,3,0.5181735585246505,0.02403387187835745
+mlp_concat,Internal locked test,Cliff-panel macro series,cliff_macro_per_series_accuracy,3,0.5330004687345974,0.007751900600247807
+mlp_concat,Internal locked test,Strong-cliff rank,cliff_primary_strong_rank_accuracy,3,0.5537757437070938,0.02421740330493903
+moltrans,Internal locked test,Macro Spearman,fixed_macro_target_spearman,3,0.22994276237019365,0.00965529418157487
+moltrans,Internal locked test,RMSE,rmse,3,6.870848971542524,9.646881787469079
+moltrans,Internal locked test,General macro rank,general_macro_per_target_accuracy,3,0.58448207143288,0.00682240936860524
+moltrans,Internal locked test,Cliff-panel macro target,cliff_macro_per_target_accuracy,3,0.5551314870448282,0.010347247032332753
+moltrans,Internal locked test,Cliff-panel macro series,cliff_macro_per_series_accuracy,3,0.5420755502222468,0.014015242075682263
+moltrans,Internal locked test,Strong-cliff rank,cliff_primary_strong_rank_accuracy,3,0.623951182303585,0.019992894617972823
+deepdta,Internal locked test,Macro Spearman,fixed_macro_target_spearman,3,0.2354809017857495,0.007080627949444303
+deepdta,Internal locked test,RMSE,rmse,3,1.2218469685881124,0.004130288297629388
+deepdta,Internal locked test,General macro rank,general_macro_per_target_accuracy,3,0.5820554755567326,0.007058288942365908
+deepdta,Internal locked test,Cliff-panel macro target,cliff_macro_per_target_accuracy,3,0.5411250843363403,0.0314725701804328
+deepdta,Internal locked test,Cliff-panel macro series,cliff_macro_per_series_accuracy,3,0.5235962652008391,0.011352817286044632
+deepdta,Internal locked test,Strong-cliff rank,cliff_primary_strong_rank_accuracy,3,0.5400457665903889,0.01650137883507546

@@ -1,0 +1,31 @@
+seed: 42
+training:
+  validation_fraction: 0.2
+  max_epochs: 100
+  patience: 15
+  batch_size: 128
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  gradient_clip_norm: 5.0
+  checkpoint_every_epochs: 5
+  pointwise_loss: mse
+  label_transform: subtract_fit_train_mean
+  selection: minimum_inner_validation_mse_then_fresh_full_train_refit
+  pair_weights:
+    rank: 1.0
+    delta: 0.5
+    consistency: 0.25
+queue:
+  capacity: 8192
+  top_k: 8
+  tie_threshold: 0.1
+  rank_margin: 0.2
+  weight: 0.1
+  warmup_epochs: 2
+  ramp_end_epoch: 10
+random_forest:
+  fingerprint_radius: 2
+  fingerprint_bits: 2048
+  n_estimators: 500
+  max_features: sqrt
+  min_samples_leaf: 1

@@ -35,9 +35,9 @@ python -m pairdta evaluate classic
 ```
 
 | Dataset | Training rows | Test rows | MSE ↓ | Concordance index ↑ |
-| --- | ---: | ---: | ---: | ---: |
-| Davis | 25,046 | 5,010 | 0.2049 | 0.9005 |
-| KIBA | 98,545 | 19,709 | 0.1303 | 0.8902 |
+| ------- | ------------: | --------: | -----: | -------------------: |
+| Davis   |        25,046 |     5,010 | 0.2049 |               0.9005 |
+| KIBA    |        98,545 |    19,709 | 0.1303 |               0.8902 |
 
 ### MoleculeACE
 
@@ -46,10 +46,10 @@ python -m pairdta fetch moleculeace
 python -m pairdta evaluate moleculeace
 ```
 
-| Method | All molecules, RMSE ↓ | Cliff molecules, RMSE ↓ |
-| --- | ---: | ---: |
-| PairDTA | 0.7073 | 0.7908 |
-| ECFP4 random forest | 0.6874 | 0.7840 |
+| Method              | All molecules, RMSE ↓ | Cliff molecules, RMSE ↓ |
+| ------------------- | ---------------------: | -----------------------: |
+| PairDTA             |                 0.7073 |                   0.7908 |
+| ECFP4 random forest |                 0.6874 |                   0.7840 |
 
 Each of the 30 tasks receives equal weight. The official test splits contain 9,802 observations, including 3,790 cliff molecules. The forest uses a fixed local configuration.
 
@@ -72,14 +72,14 @@ python -m pairdta evaluate internal
 python -m pairdta intervals
 ```
 
-| Training objective or baseline | RMSE ↓ | Macro Spearman ↑ | General pairs ↑ | Cliff panel ↑ | Strong cliffs ↑ |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Pointwise | 1.0522 | 0.3272 | 0.6075 | 0.5277 | 0.5744 |
-| Pointwise + general pairs | 1.1075 | 0.3221 | 0.6312 | 0.5891 | 0.5957 |
-| **PairDTA** (+ cliff pairs) | 1.1181 | 0.3173 | 0.6233 | 0.5513 | 0.6384 |
-| MLP-Concat | 1.1405 | 0.2940 | 0.6053 | 0.5182 | 0.5538 |
-| DeepDTA | 1.2218 | 0.2355 | 0.5821 | 0.5411 | 0.5400 |
-| MolTrans | 6.8708 | 0.2299 | 0.5845 | 0.5551 | 0.6240 |
+| Training objective or baseline    | RMSE ↓ | Macro Spearman ↑ | General pairs ↑ | Cliff panel ↑ | Strong cliffs ↑ |
+| --------------------------------- | ------: | ----------------: | ---------------: | -------------: | ---------------: |
+| Pointwise                         |  1.0522 |            0.3272 |           0.6075 |         0.5277 |           0.5744 |
+| Pointwise + general pairs         |  1.1075 |            0.3221 |           0.6312 |         0.5891 |           0.5957 |
+| **PairDTA** (+ cliff pairs) |  1.1181 |            0.3173 |           0.6233 |         0.5513 |           0.6384 |
+| MLP-Concat                        |  1.1405 |            0.2940 |           0.6053 |         0.5182 |           0.5538 |
+| DeepDTA                           |  1.2218 |            0.2355 |           0.5821 |         0.5411 |           0.5400 |
+| MolTrans                          |  6.8708 |            0.2299 |           0.5845 |         0.5551 |           0.6240 |
 
 Each row averages seeds 1, 42 and 2026. General and cliff-panel accuracy are averaged over targets. Strong-cliff accuracy pools all 437 pairs. The MolTrans RMSE includes extreme predictions from seed 1. See [per-metric standard deviations](results/internal.csv) and [paired bootstrap intervals](results/paired_intervals.csv).
 
@@ -107,15 +107,6 @@ python -m pairdta refit CHEMBL1862_Ki --device cuda
 ```
 
 Select `--condition pointwise` or `--condition cached_history` for the controls. To fit the forest, install `requirements-rf.txt` and pass `--condition ecfp_rf` on a MoleculeACE task. Each training run requires a fresh output directory under `runs/fit/`. Short checks use `--smoke` and write under `runs/smoke/`.
-
-## 🔬 PINK1 screening
-
-```bash
-python -m pairdta fetch weights pink1
-python -m pairdta evaluate pink1
-```
-
-The command averages the three internal PairDTA checkpoints for 53 query structures. MTK-458 scores **5.722746** and ranks **36/53**. The archived catalog contains 1,068,065 procurement IDs. Of these, 760,927 scored above the reference. The catalog comparison uses stored per-ID maxima and the original full-precision reference score. The panel is indexed by row and the catalog is anonymized.
 
 ## Score your own features
 
